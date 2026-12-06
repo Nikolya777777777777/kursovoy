@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    
+    <color name="vp_background">#F5F7F6</color>
+    <color name="vp_accent_dark">#24634B</color>
+
+    <style name="Theme.VoltPoint" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/vp_background</item>
+        <item name="android:colorAccent">@color/vp_accent_dark</item>
+    </style>
+</resources>
